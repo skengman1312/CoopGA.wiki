@@ -1,5 +1,21 @@
 [ **Reference video** ](https://www.youtube.com/watch?v=iLX_r_WPrIw&t=494s)
 
+# Bullet point implementation
+
+## First hamilton’s case
+* single gene with two alleles 1 => altruism 0 => cowardice
+* ½ of the population with each allele
+* Survival rate
+* Random 
+* Generational replacement (parents last one gen then die)
+* Stochastic binary mutation (genotype filipping) Simple case no crossingover just simple sex
+* Frequency plot and comparison with Hamilton’s eq
+* Fixed number of iterations, possibly high, must be enough to result in the extinction of one of the two alleles in the majority of cases.
+
+
+***
+
+# Video notes
 We can represent home with the max number of agents that we have.
 Maybe there's no need of food and tree, we code it implicitly. 
 
