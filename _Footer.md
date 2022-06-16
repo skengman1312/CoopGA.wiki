@@ -29,3 +29,8 @@ If the 2 siblings take the allele from the same parent, they will have the same 
 
 Hamilton rule uses r instead of p. The hamilton rule uses the “relateness” which is not the probability that another creature shares the allele in question. R is the probability that another allele is identical by descent. 
 
+
+Probabilistic genotype --> you have a probability to yell or not.
+
+More than two alleles --> we can do more than 1 gene.
+
